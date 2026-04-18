@@ -7,10 +7,7 @@ const chatRoutes = require('./routes/chat');
 
 const app = express();
 
-app.use(cors({
-  origin: ['http://localhost:3000', 'http://localhost:3001', 'https://medical-research-assistant-ivory.vercel.app'],
-  methods: ['GET', 'POST'],
-}));
+app.use(cors());
 app.use(express.json());
 
 // Routes
